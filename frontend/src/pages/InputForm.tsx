@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
+const API_BASE_URL = 'https://krishi-route-backend.onrender.com/api';
+
 interface FormData {
   crop: string;
   quantity: number;
@@ -92,7 +94,7 @@ const InputForm: React.FC = () => {
         location = await geocodeLocation(formData.locationSearch);
       }
 
-      const response = await fetch('https://krishi-route-backend.onrender.com/api/calculate-profit', {
+      const response = await fetch(`${API_BASE_URL}/calculate-profit`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

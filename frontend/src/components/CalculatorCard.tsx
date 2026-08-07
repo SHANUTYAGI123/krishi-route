@@ -11,6 +11,8 @@ import {
   AlertCircle,
 } from 'lucide-react';
 
+const API_BASE_URL = 'https://krishi-route-backend.onrender.com/api';
+
 const CROPS = [
   'Onion', 'Tomato', 'Potato', 'Mustard', 'Cotton', 'Castor Seed',
   'Arhar(Tur/Red Gram)(Whole)', 'Brinjal', 'Mousambi(Sweet Lime)', 'Spinach',
@@ -90,7 +92,7 @@ export default function CalculatorCard() {
       if (formData.locationSearch && formData.locationSearch !== 'Current Location')
         location = await geocodeLocation(formData.locationSearch);
 
-      const response = await fetch('http://localhost:3001/api/calculate-profit', {
+      const response = await fetch(`${API_BASE_URL}/calculate-profit`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
