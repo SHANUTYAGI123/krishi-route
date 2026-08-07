@@ -92,7 +92,7 @@ const InputForm: React.FC = () => {
         location = await geocodeLocation(formData.locationSearch);
       }
 
-      const response = await fetch('http://localhost:3001/api/calculate-profit', {
+      const response = await fetch('https://krishi-route-backend.onrender.com/api/calculate-profit', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
