@@ -108,56 +108,64 @@ Krishi-Route enables farmers to:
 
 ---
 
-
-
----
-
 ## 🛠 Local Setup
 
-### 1️⃣ Clone the repository
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/code-Kartik-Rathore/Krishi-Route.git
-cd Krishi-Route
+git clone https://github.com/SHANUTYAGI123/krishi-route.git
+cd krishi-route
+```
 
-2️⃣ Backend Setup
+### 2. Backend Setup
+
+```bash
 cd backend
 npm install
+```
 
+Create a `.env` file in the `backend` directory:
 
-Create a .env file:
-
+```env
 PORT=3001
 GOVERNMENT_API_KEY=your_api_key
 GOVERNMENT_API_URL=your_api_url
-
-
-Run backend:
-
-npm run dev
-
-3️⃣ Frontend Setup
-cd frontend
-npm install
-npm start
-
-📂 Project Structure
-Krishi-Route
-│── frontend
-│── backend
-│── README.md
 ```
 
-👥 Team Lazy Loaders
+Start the backend using the script configured in `backend/package.json` (for example, `npm run dev`).
+
+### 3. Frontend Setup
+
+Open a second terminal from the repository root:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+### 📂 Project Structure
+
+```text
+krishi-route/
+├── frontend/
+├── backend/
+└── README.md
+```
+
+---
+
+## 👥 Team Lazy Loaders
 
 Built for Hackathon – Problem Statement 6
 
-Kartik Rathore (Team Leader)
-Shanu
-Ekansh Aggarwal
-Himanshu Yadav
+- Kartik Rathore (Team Leader)
+- Shanu
+- Ekansh Aggarwal
+- Himanshu Yadav
 
-🏁 Conclusion
+---
+
+## 🏁 Conclusion
 
 Krishi-Route transforms mandi selection from a distance-based decision into a profit-driven intelligent recommendation system, empowering farmers with data and geospatial insights.
-
